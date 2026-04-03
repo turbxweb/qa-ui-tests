@@ -16,3 +16,5 @@ This project demonstrates basic UI test automation using Playwright and JavaScri
 ## How to run
 
 npx playwright test
+
+Tests are automatically executed using GitHub Actions.
